@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.codecast.app</string>
+<key>CFBundleName</key><string>Codecast</string>
+<key>CFBundleExecutable</key><string>Codecast</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.2</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>LSMinimumSystemVersion</key><string>15.0</string>
+<key>LSUIElement</key><true/>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Codecast sends audio to your Bluetooth headphones.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Codecast captures the sound your Mac plays so it can send it to your headphones in higher quality.</string>
+</dict></plist>
